@@ -1,1 +1,2 @@
 This line from remote server
+"This is updated in local prompt" 
